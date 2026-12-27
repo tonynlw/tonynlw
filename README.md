@@ -66,7 +66,7 @@ Web applications, digital solutions, and experiments involving front-end, back-e
 
 More projects and details will be added as my portfolio evolves.
 
-🎨 Creative Coding
+🎨 Creative Coding [Animações em Python + Pygame](https://github.com/tonynlw/animacoes-pygame)
 
 Experiments that combine programming, animation, music, and visual storytelling.
 
