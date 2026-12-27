@@ -59,8 +59,15 @@ Creative Programming
 ---
 
 🚀 Projects & Creative Work
-
+9
 💻 Development
+
+Web applications, digital solutions, and experiments involving front-end, back-end, APIs, and databases.
+
+- **[Placa Fácil](https://placfacil.netlify.app/)**: gerador de placas de oferta para mercados, com prévia ao vivo, cores e logotipo personalizados e download em PNG ou PDF.
+- **[Anota Aí](https://anotaae.netlify.app/)**: bloco de notas e lista de compras com subtotal, orçamento e envio pelo WhatsApp.
+
+🎨 Creative Coding
 
 Web applications, digital solutions, and experiments involving front-end, back-end, APIs, and databases.
 
